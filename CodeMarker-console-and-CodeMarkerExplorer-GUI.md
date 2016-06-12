@@ -7,11 +7,14 @@ Use console application to generate markers for your sources
 **Usage:**
 ![CodeMarker console](https://github.com/startflorin/Code-Analysis-Tools/blob/master/Code-Marker-Tool/doc/CodeMarker.png)
 
-**Output Example:**
+**Output:**
+![CodeMarker console](https://github.com/startflorin/Code-Analysis-Tools/blob/master/Code-Marker-Tool/doc/CodeMarkerResult.png)
 
-INFO: 10 files collected in 3 miliseconds.
+**Result:**
+![CodeMarker console](https://github.com/startflorin/Code-Analysis-Tools/blob/master/Code-Marker-Tool/doc/Merkers.png)
 
-INFO: 10 files processed in 7 miliseconds.
+**Explore Resulted Markers**
+![CodeMarker console](https://github.com/startflorin/Code-Analysis-Tools/blob/master/Code-Marker-Tool/doc/ExploreMarkers.png)
 
 Use GUI application to visualise the generated markers
 
