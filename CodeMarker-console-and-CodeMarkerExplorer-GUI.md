@@ -5,8 +5,7 @@ Because you need to index your code blocks.
 Use console application to generate markers for your sources
 
 **Usage:**
-![CodeMarker console](Code-Analysis-Tools/Code-Marker-Tool/doc/CodeMarker.png)
-Code-Analysis-Tools/Code-Marker-Tool/doc/CodeMarker.png
+![CodeMarker console](https://github.com/startflorin/Code-Analysis-Tools/blob/master/Code-Marker-Tool/doc/CodeMarker.png)
 
 **Output Example:**
 
